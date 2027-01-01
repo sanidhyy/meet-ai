@@ -95,7 +95,7 @@
 		"drizzle-kit": "^0.31.11",
 		"eslint": "^9",
 		"eslint-config-next": "16.4.6",
-		"eslint-config-prettier": "^10.1.8",
+		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-prettier": "^5.5.7",
 		"eslint-plugin-tailwindcss": "^4.4.0",
 		"mprocs": "^0.9.6",
